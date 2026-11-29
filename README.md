@@ -6,7 +6,6 @@ Agentic Chase bridges the live WhatsApp network with an advanced AI ecosystem. I
 
 ---
 
-
 ## ✨ Core Features
 
 *   **Prompt-to-Action Automation:** Set natural language background rules (e.g., *"If I get a call after 8 PM, reject it and text them I'm offline"*). The Node.js bridge listens and executes instantly without heavy LLM overhead.
