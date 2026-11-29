@@ -9,6 +9,7 @@ Agentic Chase bridges the live WhatsApp network with an advanced AI ecosystem. I
 
 ## ✨ Core Features
 
+
 *   **Prompt-to-Action Automation:** Set natural language background rules (e.g., *"If I get a call after 8 PM, reject it and text them I'm offline"*). The Node.js bridge listens and executes instantly without heavy LLM overhead.
 *   **Zero-Leakage Context Isolation:** Strict relational (SQLite) and semantic vector (ChromaDB) data fencing. Group chats and 1-to-1 direct messages are rigorously isolated—an agent summarizing a private chat cannot access group memory.
 *   **Crafty Edge Workflow Engine:** Processes chat exports and live WebSocket data. Transcribes audio notes via Gemini Audio, analyzes images via Gemini Vision, redacts PII, and chunks data by temporal gaps before vectorizing.
